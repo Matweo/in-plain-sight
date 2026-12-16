@@ -1,0 +1,11 @@
+node_modules/
+extension/dist/
+*.zip
+.venv/
+__pycache__/
+*.pyc
+bench/resultados/*
+!bench/resultados/.gitkeep
+bench/servidor/certificados/
+.DS_Store
+.env

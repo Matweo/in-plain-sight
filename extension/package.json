@@ -1,0 +1,19 @@
+{
+  "name": "in-plain-sight-extension",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Extensión de Google Chrome de In Plain Sight",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "tldts": "^7.6.9"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "vitest": "^5.1.2"
+  }
+}

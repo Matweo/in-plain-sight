@@ -1,0 +1,53 @@
+:root {
+  --azul: #1f1f41;
+  --dorado: #d5af7e;
+  --texto: #33344d;
+}
+
+body {
+  width: 300px;
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: var(--texto);
+}
+
+header {
+  background: var(--azul);
+  color: var(--dorado);
+  padding: 10px 14px;
+}
+
+h1 {
+  font-size: 16px;
+  margin: 0;
+}
+
+main {
+  padding: 14px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--dorado);
+  color: var(--azul);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+#estado {
+  min-height: 1.2em;
+  font-size: 13px;
+}
+
+footer {
+  padding: 0 14px 12px;
+  color: #6b6e85;
+}
