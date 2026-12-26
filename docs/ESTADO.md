@@ -4,7 +4,7 @@
 
 ## Iteración activa
 
-Iteración 1 (semanas 1 y 2): base de la extensión y análisis de URL. Fecha de inicio por confirmar.
+Iteración 1 (semanas 1 y 2): base de la extensión y análisis de URL. Fecha de inicio tentativa: 26 de diciembre de 2026, con cierre el 8 de enero de 2027. Se confirma en la reunión del 26 de diciembre.
 
 Meta: la extensión carga en Chrome, analiza la URL de la pestaña activa cuando el usuario lo pide y sus pruebas unitarias pasan.
 
@@ -18,11 +18,14 @@ Meta: la extensión carga en Chrome, analiza la URL de la pestaña activa cuando
 
 ## En curso
 
-Ninguna tarea. KAN-15 quedó terminada; las otras seis de la iteración 1 están en Por hacer:
+| Tarea | Responsable | Situación |
+|---|---|---|
+| KAN-14 Precisar requisitos y arquitectura local | Cristian, revisa Jimmy | Borradores en docs/requisitos.md, docs/arquitectura.md y docs/decisiones/, en revisión |
+
+KAN-15 quedó terminada. Las otras cinco tareas de la iteración 1 están en Por hacer:
 
 | Tarea | Responsable |
 |---|---|
-| KAN-14 Precisar requisitos y arquitectura local | Ambos (sin asignar en Jira) |
 | KAN-16 Definir esquema de referencias y protocolo de prueba | Cristian |
 | KAN-17 Confirmar los diez sitios y sus tres páginas públicas | Cristian |
 | KAN-18 Comprobar el procesamiento de imágenes en el service worker | Jimmy |
@@ -34,10 +37,20 @@ Ninguna tarea. KAN-15 quedó terminada; las otras seis de la iteración 1 están
 - 001 Procesamiento de imágenes sin documento offscreen (KAN-18, Jimmy).
 - 002 Firma DOM y cálculo de Jaccard (KAN-20, Jimmy).
 - 003 Reglas de decisión, asociación y no concluyente (KAN-25, Jimmy, iteración 2).
+- 004 Zoom y tamaño de ventana en la captura (por asignar).
+- 005 Permisos de la versión de pruebas (por asignar).
+
+Las cinco tienen un borrador en docs/decisiones/ con estado "propuesta".
+
+## Defectos conocidos
+
+- El extractor DOM se compila vacío y devolvería `undefined` (KAN-22). El arreglo probado está en docs/arquitectura.md.
+- Las páginas internas del navegador devuelven `no_concluyente` en lugar de no analizable (KAN-19).
 
 ## Pendientes de organización
 
 - Jimmy revisa y aprueba el PR #1 (estado y bitácora de KAN-15).
+- Jimmy revisa el PR de KAN-14, después del PR #1.
 - Confirmar la fecha de inicio de la iteración 1.
 - Poner en el tablero de Jira los límites de trabajo en progreso de docs/CONVENCIONES.md (se hace a mano en la configuración del tablero, Columnas).
 

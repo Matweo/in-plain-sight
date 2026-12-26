@@ -2,6 +2,13 @@
 
 La entrada más reciente va arriba. Plantilla en docs/CONVENCIONES.md.
 
+## 2026-12-25 · Cristian (con Claude), segunda sesión
+- Hecho: KAN-14 borradores de docs/requisitos.md, docs/arquitectura.md y las decisiones 001 a 005 (PR de la rama docs/KAN-14-requisitos-arquitectura, en revisión).
+- Hecho: KAN-14 pasa a En progreso con Cristian como responsable; comentarios en KAN-16, KAN-18, KAN-19, KAN-20, KAN-22, KAN-24, KAN-25 y KAN-27 con lo que les afecta.
+- Decisiones: ninguna cerrada. 001 a 005 quedan como propuestas.
+- Pendiente: reunión del 26 de diciembre para confirmar la fecha de inicio, revisar KAN-14 y asignar las decisiones 004 y 005. Jimmy aprueba el PR #1 y después el de KAN-14. Corregir el extractor que se compila vacío (KAN-22) y el estado no analizable (KAN-19).
+- Bloqueos: ninguno.
+
 ## 2026-12-25 · Cristian (con Claude)
 - Hecho: KAN-15 main protegida con la regla "Proteger main" (activa, sin excepciones): bloquea borrado y force push, exige PR con una aprobación que se descarta con commits nuevos, y exige los chequeos `extension` y `banco-de-pruebas` con la rama al día. Se pudo configurar porque la cuenta de Cristian ya tiene GitHub Pro por el Student Developer Pack.
 - Hecho: KAN-15 app de Atlassian (GitHub for Jira) instalada en el repositorio.
