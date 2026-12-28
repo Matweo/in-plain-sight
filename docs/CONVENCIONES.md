@@ -27,6 +27,18 @@ Ejemplo: `KAN-21 feat: calcula la distancia de edición sobre la etiqueta princi
 - Se integra a main solo con la aprobación del otro integrante. Nadie aprueba su propio código.
 - La integración continua debe pasar antes de pedir revisión.
 
+## Trabajo asíncrono con la rama desarrollo
+
+Regla temporal, propuesta el 2026-12-28. Permite que cada uno avance aunque el otro no esté disponible, sin cambiar la regla de main.
+
+- `desarrollo` reúne el trabajo que espera revisión. Las ramas nuevas salen de ahí y sus PR apuntan ahí.
+- Un PR entra a `desarrollo` cuando su autor lo leyó y la integración continua pasa. Cada tarea conserva su propio PR.
+- main no cambia: solo recibe un PR desde `desarrollo` con la aprobación del otro integrante.
+- En Jira, la tarea espera en Pruebas. Pasa a Hecho cuando el otro integrante la revisa y llega a main. Si Pruebas supera el límite de 3, se anota en la bitácora.
+- Las tareas conservan su responsable. Si hay que tomar una del otro integrante, primero se le avisa y se deja un comentario en Jira.
+- Las decisiones se registran como "propuesta" y se aceptan entre los dos.
+- Al volver, basta con leer la bitácora y revisar el PR de `desarrollo` a main. Los comentarios se atienden en ramas nuevas.
+
 ## Jira
 
 - Columnas: Backlog, Por hacer, En progreso, Pruebas, Hecho.

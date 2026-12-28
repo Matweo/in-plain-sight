@@ -1,0 +1,22 @@
+{
+  "id": "bancolombia",
+  "nombre": "Bancolombia",
+  "sector": "banca",
+  "dominiosOficiales": [
+    "bancolombia.com"
+  ],
+  "marcas": [
+    "bancolombia"
+  ],
+  "paginaReferencia": {
+    "descripcion": "Ingreso a la Sucursal Virtual Personas",
+    "url": "https://svpersonas.apps.bancolombia.com",
+    "verificada": null
+  },
+  "criterioSeleccion": "Tabla A5 del anteproyecto: servicio usado en Colombia, página pública sin inicio de sesión, al menos tres páginas públicas e ingreso habitual de credenciales o datos de pago. Por confirmar en KAN-17.",
+  "captura": null,
+  "firmas": {
+    "dom": null,
+    "visual": null
+  }
+}

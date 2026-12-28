@@ -1,6 +1,6 @@
 # Repositorio de referencias
 
-Paquete JSON con los diez sitios de referencia: dominios oficiales, página pública, fecha de captura, criterio de selección, versión y firmas (DOM y visual). El esquema se define en KAN-16 y las firmas se construyen en KAN-24 y KAN-28.
+Paquete JSON con los diez sitios de referencia: dominios oficiales, página pública, fecha de captura, criterio de selección, versión y firmas (DOM y visual). Las firmas se construyen en KAN-24 y KAN-28.
 
 No contiene contraseñas, sesiones ni datos personales.
 
@@ -16,3 +16,21 @@ No contiene contraseñas, sesiones ni datos personales.
 | 8 | SIMIT (FCM) | fcm.org.co | Consulta de multas de tránsito | Trámite de tránsito |
 | 9 | Prosperidad Social | prosperidadsocial.gov.co | Consulta de Renta Ciudadana | Consulta de subsidios |
 | 10 | Enel Colombia | enel.com.co | Pago de la factura en línea | Pago de servicios públicos |
+
+## Archivos
+
+| Archivo | Contenido |
+|---|---|
+| `esquema.json` | Esquema JSON de un sitio (KAN-16) |
+| `repositorio.json` | Versión del repositorio y del esquema |
+| `sitios/<id>.json` | Un archivo por sitio |
+
+Los diez sitios ya tienen dominio oficial y marcas. La URL exacta y su fecha de verificación se completan en KAN-17. `captura` y `firmas` quedan en `null` hasta KAN-24 y KAN-28.
+
+## Agregar o cambiar una referencia
+
+1. Crear o editar `sitios/<id>.json` siguiendo el esquema.
+2. Subir `versionRepositorio` en `repositorio.json`.
+3. Ejecutar `npm test` en `extension/`, que valida todos los archivos.
+
+No hace falta cambiar el código de los módulos (RNF-06). La versión distribuida de la extensión solo incluirá dominios, marcas y firmas; el resto de campos se queda en el paquete de evaluación (tabla A2 del anteproyecto).

@@ -1,0 +1,23 @@
+{
+  "id": "prosperidad-social",
+  "nombre": "Prosperidad Social",
+  "sector": "tramites",
+  "dominiosOficiales": [
+    "prosperidadsocial.gov.co"
+  ],
+  "marcas": [
+    "prosperidadsocial",
+    "rentaciudadana"
+  ],
+  "paginaReferencia": {
+    "descripcion": "Consulta de Renta Ciudadana",
+    "url": "https://rentaciudadana.prosperidadsocial.gov.co",
+    "verificada": null
+  },
+  "criterioSeleccion": "Tabla A5 del anteproyecto: servicio usado en Colombia, página pública sin inicio de sesión, al menos tres páginas públicas e ingreso habitual de credenciales o datos de pago. Por confirmar en KAN-17.",
+  "captura": null,
+  "firmas": {
+    "dom": null,
+    "visual": null
+  }
+}

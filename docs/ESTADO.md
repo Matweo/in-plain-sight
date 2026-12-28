@@ -1,10 +1,10 @@
 # Estado del proyecto
 
-Última actualización: 2026-12-25 · Cristian
+Última actualización: 2026-12-28 · Cristian
 
 ## Iteración activa
 
-Iteración 1 (semanas 1 y 2): base de la extensión y análisis de URL. Fecha de inicio tentativa: 26 de diciembre de 2026, con cierre el 8 de enero de 2027. Se confirma en la reunión del 26 de diciembre.
+Iteración 1 (semanas 1 y 2): base de la extensión y análisis de URL. Inicio: 28 de diciembre de 2026, con cierre previsto el 10 de enero de 2027. Fechas por confirmar entre los dos.
 
 Meta: la extensión carga en Chrome, analiza la URL de la pestaña activa cuando el usuario lo pide y sus pruebas unitarias pasan.
 
@@ -14,6 +14,8 @@ Meta: la extensión carga en Chrome, analiza la URL de la pestaña activa cuando
 - La extensión carga en Chrome y muestra la ventana con el botón Analizar; el análisis todavía no está implementado.
 - La rama main está protegida con la regla "Proteger main": no se puede borrar ni recibir force push, todo cambio entra por PR con una aprobación (las aprobaciones viejas se descartan con cada commit nuevo) y deben pasar los chequeos `extension` y `banco-de-pruebas` con la rama al día. Nadie está exento, tampoco el dueño del repositorio.
 - La app de Atlassian (GitHub for Jira) está instalada en el repositorio: las ramas, commits y PR que lleven la clave KAN-n aparecen dentro de la tarea.
+- Repositorio de referencias: esquema JSON validado y los diez sitios con dominio oficial y marcas. Faltan las URL exactas (KAN-17) y las firmas (KAN-24, KAN-28).
+- La rama `desarrollo` reúne lo que espera revisión. Ver docs/CONVENCIONES.md.
 - Jira configurado: 10 épicas y 38 tareas (KAN-4 a KAN-51).
 
 ## En curso
@@ -21,12 +23,12 @@ Meta: la extensión carga en Chrome, analiza la URL de la pestaña activa cuando
 | Tarea | Responsable | Situación |
 |---|---|---|
 | KAN-14 Precisar requisitos y arquitectura local | Cristian, revisa Jimmy | Borradores en docs/requisitos.md, docs/arquitectura.md y docs/decisiones/, en revisión |
+| KAN-16 Definir esquema de referencias y protocolo de prueba | Cristian, revisa Jimmy | data/referencias/ y docs/protocolo-de-prueba.md, en revisión |
 
-KAN-15 quedó terminada. Las otras cinco tareas de la iteración 1 están en Por hacer:
+KAN-15 quedó terminada. Las otras cuatro tareas de la iteración 1 están en Por hacer:
 
 | Tarea | Responsable |
 |---|---|
-| KAN-16 Definir esquema de referencias y protocolo de prueba | Cristian |
 | KAN-17 Confirmar los diez sitios y sus tres páginas públicas | Cristian |
 | KAN-18 Comprobar el procesamiento de imágenes en el service worker | Jimmy |
 | KAN-19 Implementar el análisis inicial de URL | Jimmy |
@@ -49,9 +51,8 @@ Las cinco tienen un borrador en docs/decisiones/ con estado "propuesta".
 
 ## Pendientes de organización
 
-- Jimmy revisa y aprueba el PR #1 (estado y bitácora de KAN-15).
-- Jimmy revisa el PR de KAN-14, después del PR #1.
-- Confirmar la fecha de inicio de la iteración 1.
+- Jimmy revisa lo acumulado: los PR #1 y #2, o un solo PR de `desarrollo` a main, que los contiene.
+- Reprogramar la reunión: fechas de la iteración, decisiones 003, 004 y 005, y puntos [P] de requisitos y protocolo.
 - Poner en el tablero de Jira los límites de trabajo en progreso de docs/CONVENCIONES.md (se hace a mano en la configuración del tablero, Columnas).
 
 ## Bloqueos

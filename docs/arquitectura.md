@@ -62,7 +62,7 @@ Los bloques con borde punteado dependen de una decisión abierta.
 | `analysis/dom.js` | Jaccard contra cada referencia | Rasgos y firmas | Señal DOM | No | KAN-22 |
 | `analysis/visual.js` | pHash, histograma y similitudes | Píxeles y huellas | Señal visual | No | KAN-27 |
 | `analysis/decision.js` | Nivel, asociación e indicios | Tres señales y parámetros | Decisión | No | KAN-25, KAN-31 |
-| `referencias/repositorio.js` | Carga y valida el JSON empaquetado | `data/referencias/*.json` | Referencias | No | KAN-16, KAN-24 |
+| `referencias/repositorio.js` | Carga y valida el JSON empaquetado | `data/referencias/sitios/*.json` | Referencias | No | KAN-16, KAN-24 |
 | `shared/mensajes.js` | Tipos de mensaje, estados y niveles | | | No | KAN-14 |
 
 ## Contratos

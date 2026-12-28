@@ -1,0 +1,23 @@
+{
+  "id": "simit",
+  "nombre": "SIMIT (Federación Colombiana de Municipios)",
+  "sector": "tramites",
+  "dominiosOficiales": [
+    "fcm.org.co"
+  ],
+  "marcas": [
+    "simit",
+    "fcm"
+  ],
+  "paginaReferencia": {
+    "descripcion": "Consulta de multas de tránsito",
+    "url": "https://www.fcm.org.co/simit",
+    "verificada": null
+  },
+  "criterioSeleccion": "Tabla A5 del anteproyecto: servicio usado en Colombia, página pública sin inicio de sesión, al menos tres páginas públicas e ingreso habitual de credenciales o datos de pago. Por confirmar en KAN-17.",
+  "captura": null,
+  "firmas": {
+    "dom": null,
+    "visual": null
+  }
+}
