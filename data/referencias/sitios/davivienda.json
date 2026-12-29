@@ -1,0 +1,22 @@
+{
+  "id": "davivienda",
+  "nombre": "Davivienda",
+  "sector": "banca",
+  "dominiosOficiales": [
+    "davivienda.com"
+  ],
+  "marcas": [
+    "davivienda"
+  ],
+  "paginaReferencia": {
+    "descripcion": "Ingreso a la banca en línea para personas",
+    "url": null,
+    "verificada": null
+  },
+  "criterioSeleccion": "Tabla A5 del anteproyecto: servicio usado en Colombia, página pública sin inicio de sesión, al menos tres páginas públicas e ingreso habitual de credenciales o datos de pago. Por confirmar en KAN-17.",
+  "captura": null,
+  "firmas": {
+    "dom": null,
+    "visual": null
+  }
+}

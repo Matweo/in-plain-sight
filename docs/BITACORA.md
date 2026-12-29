@@ -2,6 +2,13 @@
 
 La entrada más reciente va arriba. Plantilla en docs/CONVENCIONES.md.
 
+## 2026-12-28 · Cristian (con Claude)
+- Hecho: KAN-16 esquema JSON de las referencias, los diez sitios con dominio oficial y marcas, 18 pruebas nuevas y docs/protocolo-de-prueba.md (en revisión).
+- Hecho: rama `desarrollo` para avanzar de forma asíncrona; regla en docs/CONVENCIONES.md. main no cambia.
+- Decisiones: ninguna cerrada. El protocolo marca con [P] lo que falta aprobar entre los dos.
+- Pendiente: la reunión del 26 de diciembre no se hizo y queda por reprogramar. Cristian sigue con KAN-17. Jimmy conserva KAN-18, KAN-19 y KAN-20; para KAN-19 ya están los dominios y marcas en data/referencias/sitios/.
+- Bloqueos: ninguno para las tareas de Cristian. Los PR a main esperan revisión.
+
 ## 2026-12-25 · Cristian (con Claude), segunda sesión
 - Hecho: KAN-14 borradores de docs/requisitos.md, docs/arquitectura.md y las decisiones 001 a 005 (PR de la rama docs/KAN-14-requisitos-arquitectura, en revisión).
 - Hecho: KAN-14 pasa a En progreso con Cristian como responsable; comentarios en KAN-16, KAN-18, KAN-19, KAN-20, KAN-22, KAN-24, KAN-25 y KAN-27 con lo que les afecta.
