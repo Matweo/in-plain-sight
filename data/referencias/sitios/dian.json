@@ -10,10 +10,10 @@
   ],
   "paginaReferencia": {
     "descripcion": "Ingreso a los servicios en línea",
-    "url": null,
-    "verificada": null
+    "url": "https://muisca.dian.gov.co/WebArquitectura/DefLogin.faces",
+    "verificada": "2026-12-28"
   },
-  "criterioSeleccion": "Tabla A5 del anteproyecto: servicio usado en Colombia, página pública sin inicio de sesión, al menos tres páginas públicas e ingreso habitual de credenciales o datos de pago. Por confirmar en KAN-17.",
+  "criterioSeleccion": "Tabla A5 del anteproyecto: servicio usado en Colombia, página pública sin inicio de sesión, al menos tres páginas públicas e ingreso habitual de credenciales o datos de pago. Verificado en docs/sitios-de-referencia.md.",
   "captura": null,
   "firmas": {
     "dom": null,

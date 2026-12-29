@@ -21,6 +21,13 @@ RF-04 incluye marcos incrustados y la tabla A1 no. A1 habla de proporción de en
 | Nodos | Excluir `script`, `style`, `noscript` y `template`; decidir qué hacer con los nodos ocultos | La variante "Estructura" inserta nodos ocultos |
 | Formularios, contraseñas, enlaces y marcos | Indicadores aparte, fuera del conjunto de Jaccard | A1 los separa: similitud estructural e indicadores estructurales |
 
+## Evidencia de KAN-17
+
+- BBVA usa shadow DOM. Sin entrar en los shadow roots, su formulario de ingreso no se ve (117 elementos frente a 439).
+- En Banco de Bogotá los campos del formulario no se encontraron en el documento ni en los shadow roots abiertos.
+
+Conviene decidir también si se recorren los shadow roots abiertos y los iframes del mismo origen. La propuesta de no leer el contenido de los marcos puede dejar por fuera formularios de los sitios de referencia.
+
 ## Decisión
 
 Pendiente.

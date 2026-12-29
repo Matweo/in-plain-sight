@@ -2,6 +2,13 @@
 
 La entrada más reciente va arriba. Plantilla en docs/CONVENCIONES.md.
 
+## 2026-12-28 · Cristian (con Claude), segunda sesión
+- Hecho: KAN-17 los diez sitios verificados con tres páginas públicas cada uno (docs/sitios-de-referencia.md, en revisión). Ninguno se reemplaza.
+- Hecho: dominios oficiales corregidos. El ingreso de Banco de Bogotá está en bancodebogota.co y el de BBVA en bbvanet.com.co.
+- Decisiones: Cristian fijó el 28 de diciembre de 2026 como inicio de la iteración 1. La 006 (ajustes a la tabla A5) queda como propuesta.
+- Pendiente: Jimmy considera en KAN-20 que BBVA usa shadow DOM. Definir en la decisión 004 qué hacer con avisos de cookies y ventanas informativas al capturar.
+- Bloqueos: ninguno. KAN-14, KAN-16 y KAN-17 esperan revisión; con ellas la columna Pruebas llega a su límite de 3.
+
 ## 2026-12-28 · Cristian (con Claude)
 - Hecho: KAN-16 esquema JSON de las referencias, los diez sitios con dominio oficial y marcas, 18 pruebas nuevas y docs/protocolo-de-prueba.md (en revisión).
 - Hecho: rama `desarrollo` para avanzar de forma asíncrona; regla en docs/CONVENCIONES.md. main no cambia.
