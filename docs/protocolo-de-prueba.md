@@ -28,7 +28,7 @@ No se presupone que el sistema integrado supere a cada señal. La prueba mide la
 Reglas de selección:
 
 - Todos los clones salen de la página de referencia capturada para el repositorio.
-- Las páginas legítimas de los dominios oficiales son distintas de la referencia y distintas entre conjuntos. Por eso cada sitio necesita tres páginas públicas (KAN-17).
+- Las páginas legítimas de los dominios oficiales son distintas de la referencia y distintas entre conjuntos. Las tres páginas de cada sitio están en docs/sitios-de-referencia.md.
 - Ninguna página legítima se repite entre conjuntos.
 - Los parámetros de las transformaciones de la prueba final son distintos de los de calibración.
 
@@ -118,7 +118,6 @@ El tamaño corresponde a una evaluación exploratoria: cubre las ocho combinacio
 
 | Punto | Tarea |
 |---|---|
-| Tres URL por sitio | KAN-17 |
 | Rasgos de la firma DOM | KAN-20, decisión 002 |
 | Definición de bajo, medio, alto y no concluyente | KAN-25, decisión 003 |
 | Formato del registro de cada caso | KAN-26 |

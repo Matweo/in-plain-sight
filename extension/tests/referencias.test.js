@@ -28,9 +28,10 @@ describe('repositorio de referencias', () => {
     expect(new Set(dominios).size).toBe(dominios.length);
   });
 
-  it('la página de referencia pertenece a un dominio oficial', () => {
+  it('la página de referencia está verificada y pertenece a un dominio oficial', () => {
     for (const { paginaReferencia, dominiosOficiales } of sitios) {
-      if (paginaReferencia.url) expect(dominiosOficiales).toContain(parse(paginaReferencia.url).domain);
+      expect(paginaReferencia.verificada).not.toBeNull();
+      expect(dominiosOficiales).toContain(parse(paginaReferencia.url).domain);
     }
   });
 });

@@ -8,14 +8,14 @@ No contiene contraseñas, sesiones ni datos personales.
 |---|---|---|---|---|
 | 1 | Bancolombia | bancolombia.com | Ingreso a la Sucursal Virtual Personas | Banca en línea |
 | 2 | Davivienda | davivienda.com | Ingreso a la banca en línea para personas | Banca en línea |
-| 3 | Banco de Bogotá | bancodebogota.com | Ingreso a la Banca Virtual | Banca en línea |
-| 4 | BBVA Colombia | bbva.com.co | Ingreso a la banca en línea para personas | Banca en línea |
+| 3 | Banco de Bogotá | bancodebogota.com, bancodebogota.co, bancodebogota.com.co | Ingreso a la Banca Virtual | Banca en línea |
+| 4 | BBVA Colombia | bbva.com.co, bbvanet.com.co | Ingreso a la banca en línea para personas | Banca en línea |
 | 5 | Banco Falabella | bancofalabella.com.co | Ingreso a la banca en línea | Banca en línea |
-| 6 | PSE (ACH Colombia) | pse.com.co | Página de pago y selección de banco | Pagos en línea |
+| 6 | PSE (ACH Colombia) | pse.com.co | Registro de usuario en PSE | Pagos en línea |
 | 7 | DIAN | dian.gov.co | Ingreso a los servicios en línea | Trámite tributario |
 | 8 | SIMIT (FCM) | fcm.org.co | Consulta de multas de tránsito | Trámite de tránsito |
 | 9 | Prosperidad Social | prosperidadsocial.gov.co | Consulta de Renta Ciudadana | Consulta de subsidios |
-| 10 | Enel Colombia | enel.com.co | Pago de la factura en línea | Pago de servicios públicos |
+| 10 | Enel Colombia | enel.com.co | Ingreso a la zona privada | Pago de servicios públicos |
 
 ## Archivos
 
@@ -25,7 +25,7 @@ No contiene contraseñas, sesiones ni datos personales.
 | `repositorio.json` | Versión del repositorio y del esquema |
 | `sitios/<id>.json` | Un archivo por sitio |
 
-Los diez sitios ya tienen dominio oficial y marcas. La URL exacta y su fecha de verificación se completan en KAN-17. `captura` y `firmas` quedan en `null` hasta KAN-24 y KAN-28.
+Los diez sitios tienen dominios oficiales, marcas y página de referencia verificada (docs/sitios-de-referencia.md). `captura` y `firmas` quedan en `null` hasta KAN-24 y KAN-28.
 
 ## Agregar o cambiar una referencia
 
