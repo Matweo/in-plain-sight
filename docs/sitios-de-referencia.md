@@ -26,7 +26,7 @@ Las direcciones se guardan sin parámetros. DIAN y Enel agregan parámetros de s
 
 - BBVA construye su página con shadow DOM: un recorrido normal ve 117 elementos y ningún campo de contraseña; al entrar en los shadow roots abiertos se ven 439 y aparece el campo. Un extractor que los ignore no ve el formulario.
 - En Banco de Bogotá el formulario se ve en pantalla, pero sus campos no aparecieron en el documento principal ni en los shadow roots abiertos. La página también usa iframes. Falta averiguar dónde están.
-- Bancolombia y Davivienda piden la clave en un paso posterior: la página de ingreso no tiene campo de contraseña. Ese indicador no sirve igual para todos los sitios.
+- Contar solo campos `type="password"` no basta. Bancolombia pide la clave en un campo de texto enmascarado con CSS (`-webkit-text-security`), y Davivienda la pide después de escribir el documento, así que su página de ingreso no la muestra.
 
 **Marca fuera de su dominio (KAN-19)**
 
