@@ -42,9 +42,9 @@ El Word de partida se obtuvo convirtiendo el PDF. Se reconstruyó sin cambiar el
 | Estudio | Resultado |
 |---|---|
 | Aljofey et al., Sahingoz et al., Cao et al., Wang et al. | Coinciden con el PDF del artículo |
-| Ji et al. | Coincide con la versión de arXiv; falta el PDF |
+| Ji et al. | Coincide con el PDF publicado en USENIX Security 2025 |
 | Yoon et al. | La exactitud de 0,9884 aparece en el artículo, que da varios valores de F1: 0,9927 en su mejor configuración, 0,9718 en la ablación y 0,9709 en validación cruzada. Se agregó el último. También se nombraron las redes convolucionales de grafos (GCN), que faltaban |
-| Saha Roy y Nilizadeh | Corregido según la versión citada, NDSS 2026, que se basa en el contenido y no en la URL. La versión de arXiv de abril de 2025 describía un ensamble de URL y código fuente. Las cifras coinciden en ambas |
+| Saha Roy y Nilizadeh | Corregido según la versión citada, NDSS 2026, que se basa en el contenido y no en la URL. La versión de arXiv de abril de 2025 describía un ensamble de URL y código fuente. Se ajustaron la memoria (51 a 308 MB) y el tiempo (0,59 a 0,81 s) a los equipos de usuario; los valores de 28 MB y 0,44 s eran del equipo experimental, sin la extensión |
 | Mohammad et al. | Corregido: las explicaciones para analistas son de otro sistema que el artículo cita. Se agregó el F1 de 0,977 |
 | APWG, primer y segundo trimestre de 2026 | Coinciden 971.181 (13,8 %) y 1.069.681 (10,1 %). El informe habla de ataques, así que se unificó ese término |
 | Montañez et al. | Coinciden las definiciones y la cita de Kumaraguru et al. |
