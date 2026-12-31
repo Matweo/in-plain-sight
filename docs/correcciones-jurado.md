@@ -25,7 +25,7 @@ El Word de partida se obtuvo convirtiendo el PDF. Se reconstruyó sin cambiar el
 | Condiciones de prueba y privacidad de las imágenes | Sección nueva | 3.7.6, B5, C4 | Hecho |
 | Chrome Web Store | El entregable es el envío, la evidencia y la atención de observaciones | A2, 4 y C5 | Hecho |
 | Computadores y presupuesto | Los equipos ya eran de los estudiantes; tres columnas; imprevistos solo sobre desembolsos | 5, Tabla 3, E1 a E5 | Hecho |
-| Tabla B4 | Duplicado corregido y cifras comparadas con los artículos | B4 | Falta Wang et al. |
+| Tabla B4 | Duplicado corregido y cifras comparadas con los artículos | B4 | Hecho |
 | Correcciones de estilo y uniformidad | Apartado 4 del concepto; "iteración", "s. f." y porcentajes uniformes | Todo el documento | Hecho |
 
 ## Presupuesto
@@ -41,11 +41,13 @@ El Word de partida se obtuvo convirtiendo el PDF. Se reconstruyó sin cambiar el
 
 | Estudio | Resultado |
 |---|---|
-| Aljofey et al., Sahingoz et al., Ji et al., Cao et al. | Las cifras principales coinciden con el artículo o su resumen |
-| Yoon et al. | La exactitud de 0,9884 aparece en el artículo, que da varios valores de F1: 0,9927 en su mejor configuración, 0,9718 en la ablación y 0,9709 en validación cruzada. Se agregó el último |
-| Saha Roy y Nilizadeh | Corregido: es un solo modelo MobileBERT sobre el código HTML y no usa la URL como rasgo |
+| Aljofey et al., Sahingoz et al., Cao et al., Wang et al. | Coinciden con el PDF del artículo |
+| Ji et al. | Coincide con la versión de arXiv; falta el PDF |
+| Yoon et al. | La exactitud de 0,9884 aparece en el artículo, que da varios valores de F1: 0,9927 en su mejor configuración, 0,9718 en la ablación y 0,9709 en validación cruzada. Se agregó el último. También se nombraron las redes convolucionales de grafos (GCN), que faltaban |
+| Saha Roy y Nilizadeh | Corregido según la versión citada, NDSS 2026, que se basa en el contenido y no en la URL. La versión de arXiv de abril de 2025 describía un ensamble de URL y código fuente. Las cifras coinciden en ambas |
 | Mohammad et al. | Corregido: las explicaciones para analistas son de otro sistema que el artículo cita. Se agregó el F1 de 0,977 |
-| Wang et al. | Confirmados el tiempo y el almacenamiento en una fuente secundaria. Sin verificar la precisión (91 %) y la sensibilidad (88 %); el artículo es de pago |
+| APWG, primer y segundo trimestre de 2026 | Coinciden 971.181 (13,8 %) y 1.069.681 (10,1 %). El informe habla de ataques, así que se unificó ese término |
+| Montañez et al. | Coinciden las definiciones y la cita de Kumaraguru et al. |
 
 ## Otros cambios
 
