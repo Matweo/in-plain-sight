@@ -30,6 +30,17 @@ Si se confirma esa lectura, la cobertura de la clase legítima rondaría 10 de 4
 
 Pendiente. Se propone la opción 1, que respeta las fuentes de verdad.
 
+Propuesta de reglas, escrita también en la Tabla C9 del anteproyecto (KAN-51):
+
+| Resultado | Condición |
+|---|---|
+| Bajo | El dominio registrable coincide con un dominio oficial |
+| Medio | Dominio no oficial, una sola señal activada y al menos un indicador de apoyo de otra señal |
+| Alto | Dominio no oficial y dos o más señales activadas para la misma referencia |
+| No concluyente | Ninguna señal activada, empate, una sola señal sin apoyo, señal ausente que impide decidir, o más de 5 s |
+
+Si cambia, hay que actualizar la Tabla C9.
+
 ## Consecuencias
 
 - KAN-16 y KAN-26 deben separar en el registro los tres subgrupos de páginas legítimas.

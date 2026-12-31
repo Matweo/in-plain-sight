@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-Última actualización: 2026-12-28 · Cristian
+Última actualización: 2026-12-30 · Cristian
 
 ## Iteración activa
 
@@ -25,6 +25,7 @@ Meta: la extensión carga en Chrome, analiza la URL de la pestaña activa cuando
 | KAN-14 Precisar requisitos y arquitectura local | Cristian, revisa Jimmy | Borradores en docs/requisitos.md, docs/arquitectura.md y docs/decisiones/, en revisión |
 | KAN-16 Definir esquema de referencias y protocolo de prueba | Cristian, revisa Jimmy | data/referencias/ y docs/protocolo-de-prueba.md, en revisión |
 | KAN-17 Confirmar los diez sitios y sus tres páginas públicas | Cristian, revisa Jimmy | docs/sitios-de-referencia.md y decisión 006, en revisión |
+| KAN-51 Correcciones del jurado en el documento | Cristian, revisa Jimmy | docs/documento/ y docs/correcciones-jurado.md; falta confirmar el título con el director |
 
 KAN-15 quedó terminada. Las otras tres tareas de la iteración 1 están en Por hacer:
 
