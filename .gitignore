@@ -9,3 +9,8 @@ bench/resultados/*
 bench/servidor/certificados/
 .DS_Store
 .env
+
+# Artículos descargados (con derechos de autor) y salidas locales
+docs/Referencias/
+docs/referencias/
+Claude outputs/

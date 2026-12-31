@@ -2,6 +2,13 @@
 
 La entrada más reciente va arriba. Plantilla en docs/CONVENCIONES.md.
 
+## 2026-12-30 · Cristian (con Claude)
+- Hecho: KAN-51 correcciones del jurado en el anteproyecto, con control de cambios y versión limpia en docs/documento/. Qué se hizo con cada observación: docs/correcciones-jurado.md.
+- Hecho: presupuesto rehecho. Los portátiles ya eran de los integrantes, así que pasan a aporte en especie.
+- Decisiones: ninguna cerrada. El documento usa las propuestas 001, 002, 003, 005 y 006; si alguna cambia, hay que ajustarlo.
+- Pendiente: Cristian lee el documento; el director confirma el título; los PDF de los artículos se guardan solo en local (docs/Referencias/, fuera de git) porque tienen derechos de autor. KAN-18, KAN-19 y KAN-20 siguen por empezar.
+- Bloqueos: ninguno.
+
 ## 2026-12-28 · Cristian (con Claude), segunda sesión
 - Hecho: KAN-17 los diez sitios verificados con tres páginas públicas cada uno (docs/sitios-de-referencia.md, en revisión). Ninguno se reemplaza.
 - Hecho: dominios oficiales corregidos. El ingreso de Banco de Bogotá está en bancodebogota.co y el de BBVA en bbvanet.com.co.
